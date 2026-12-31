@@ -12,6 +12,14 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <!-- CSS -->
     <link rel="stylesheet" href="./assets/style.css" />
+    <!-- Apply the saved theme before the first paint (no light flash in dark mode) -->
+    <script>
+        try {
+            if (localStorage.getItem('theme') === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        } catch (e) { /* storage unavailable: keep the light theme */ }
+    </script>
 </head>
 <body>
 
@@ -33,9 +41,9 @@
                     <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">
                         <i class="fas fa-moon"></i>
                     </button>
-                    <div class="hamburger" id="hamburger">
+                    <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">
                         <i class="fas fa-bars"></i>
-                    </div>
+                    </button>
                 </div>
             </nav>
         </div>
