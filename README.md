@@ -73,9 +73,9 @@ Plain **HTML, CSS and JavaScript**. No build step, no frameworks, no backend. �
 
 ### 📱 Mobile (390 px)
 
-| Light | Dark |
-| :---: | :---: |
-| <img src="./screenshots/mobile-hero.png" alt="Mobile, light theme" width="260"> | <img src="./screenshots/mobile-dark.png" alt="Mobile, dark theme" width="260"> |
+| Light | Menu open | Dark |
+| :---: | :---: | :---: |
+| <img src="./screenshots/mobile-hero.png" alt="Mobile, light theme" width="240"> | <img src="./screenshots/mobile-menu.png" alt="Mobile menu open" width="240"> | <img src="./screenshots/mobile-dark.png" alt="Mobile, dark theme" width="240"> |
 
 ## 🧭 Page Sections
 
