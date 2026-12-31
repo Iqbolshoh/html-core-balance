@@ -113,4 +113,4 @@ document.querySelectorAll('.service-card, .team-member, .contact-card').forEach(
     observer.observe(el);
 });
 
-console.log('✅ Company website loaded successfully!');
+console.log('✅ Core Balance website loaded successfully!');
